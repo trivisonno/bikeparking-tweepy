@@ -58,7 +58,7 @@ tqdm==4.62.3
 troposphere==3.1.1
 tweepy==4.3.0
 ujson==4.2.0
-urllib3==1.26.7
+urllib3==2.6.3
 Werkzeug==2.0.2
 wsgi-request-logger==0.4.6
 xarray==0.20.1
